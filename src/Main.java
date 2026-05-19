@@ -25,7 +25,7 @@ public class Main {
         outputPath(bfs, "Kyzylorda");
     }
 
-    public static void fillWithoutWeights(UnweightedGraph<String> graph) {
+    public static void fillWithoutWeights(UnWeightedGraph<String> graph) {
         graph.addEdge("Almaty", "Astana"); // 16 - 19
         graph.addEdge("Shymkent", "Atyrau");
         graph.addEdge("Atyrau", "Astana");
